@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Error 404</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background-color: #111;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 120px;
+        }
+
+        h1 {
+            font-size: 80px;
+            margin-bottom: 10px;
+        }
+
+        .box {
+            margin-top: 30px;
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            background: crimson;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: white;
+            color: black;
+        }
+
+        .hidden {
+            display: none;
+            margin-top: 20px;
+            font-size: 18px;
+            color: #00ffcc;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>404</h1>
+    <div class="box">
+        Error: Brain Not Found.
+        <br>
+        Attempting to reconnect...
+    </div>
+
+    <button onclick="reveal()">Fix Error</button>
+
+    <div id="result" class="hidden">
+        System Update Complete.<br><br>
+        Brain located. 🧠<br>
+        Status: Just pretending to be dumb.<br><br>
+        Verdict: Still cute though 😌
+    </div>
+
+<script>
+    function reveal() {
+        document.getElementById("result").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
